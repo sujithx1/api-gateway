@@ -1,0 +1,21 @@
+{
+  "name": "api-gateway",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun dist/index.js",
+    "build": "bun build  src/index.ts --outdir dist --target bun --external:hono --external:jose"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "hono": "^4.11.3",
+    "jose": "^6.1.3"
+  }
+}
